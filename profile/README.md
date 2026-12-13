@@ -27,6 +27,10 @@ two reconstructions above are the laboratory's subject.
 - **[common](https://github.com/original-bitcoin-laboratory/common)** — the umbrella: what
   *"Bitcoin"* and *"a satoshi"* actually **are** (argued from the artifacts), the honest claims,
   the neutral conformance + attack‑surface matrices, and the release framing.
+- **[original](https://github.com/original-bitcoin-laboratory/original)** — the baseline: of the
+  releases whose bytes match a 2009 record, **v0.1.3** (13 January 2009) is the latest carrying only
+  Satoshi Nakamoto's MIT notice and predating shared version control, chosen by six machine checks; its
+  unmodified program accepts every real block of 2009. [bitcoin-lab.org/original](https://bitcoin-lab.org/original.html)
 - **[genesis](https://github.com/original-bitcoin-laboratory/genesis)** — **OBL‑JAN09**: the full
   executable reconstruction of Bitcoin **v0.1.0** + derivatives (script engine, UTXO ledger,
   wallet, P2P, the origin‑distance tracker, and more) — and the home of the
