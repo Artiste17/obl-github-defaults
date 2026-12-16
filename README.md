@@ -21,8 +21,9 @@ way to specialize: override the file, do not weaken the default.
 
 - **[`common`](https://github.com/original-bitcoin-laboratory/common)** — umbrella: roadmap and
   cross-edition conformance.
-- **[`original`](https://github.com/original-bitcoin-laboratory/original)** — the v0.1.3 baseline
-  and its release verification tools.
+- **[`original`](https://github.com/original-bitcoin-laboratory/original)** — the v0.1.3 baseline:
+  the latest release machine-verifiable as Satoshi Nakamoto's MIT-licensed code, and its unmodified
+  program accepting every real block of 2009.
 - **[`pre-genesis`](https://github.com/original-bitcoin-laboratory/pre-genesis)** — OBL-NOV08, the
   November 2008 pre-release, its constitution executed as the NOV08-X network.
 - **[`genesis`](https://github.com/original-bitcoin-laboratory/genesis)** — OBL-JAN09, the January
